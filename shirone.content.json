@@ -10,6 +10,8 @@
 		"assets": "src/assets",
 		"public": "public"
 	},
-	"keep": [],
+	"keep": [
+		"public/assets/audio/**"
+	],
 	"prune": true
 }
